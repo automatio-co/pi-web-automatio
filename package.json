@@ -1,0 +1,16 @@
+{
+  "name": "@automatio-ai/pi-web",
+  "version": "1.0.0",
+  "description": "Web search, page reading, screenshots and research tasks for the Pi coding agent, through the Automatio API.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://automatio.ai/docs/integrations",
+  "repository": { "type": "git", "url": "git+https://github.com/automatio-co/pi-web-automatio.git" },
+  "keywords": ["pi-package", "pi-extension", "web-search", "web-fetch", "screenshot", "automatio"],
+  "files": ["extensions"],
+  "pi": { "extensions": ["./extensions"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*", "typebox": "*" },
+  "scripts": { "test": "node test/load-in-pi.mjs" },
+  "publishConfig": { "access": "public" }
+}
